@@ -23,9 +23,9 @@ DiaryX is a free-form canvas journaling and scrapbooking app for iOS/iPadOS. Des
 ### Installation (Sideloading)
 1. Download the latest `.ipa` file from the [Releases](../../releases) page.
 2. Verify file integrity using the `SHA-256` checksum provided in the release notes.
-3. Install on your device using your preferred sideloading tool:
-   - **SideStore:** Import the `.ipa` and sign with your personal Apple ID.
-   - **LiveContainer:** Import and launch inside the container. *(Note: On iPadOS, please set `UIDeviceFamily` to `1` in LiveContainer's own `Info.plist` so it launches in portrait iPhone simulator mode and prevents UI layout anomalies.)*
+3. Install on your device using your preferred sideloading tool (**SideStore is recommended**):
+   - **SideStore (Recommended):** Import the `.ipa` and sign with your personal Apple ID for the most stable experience.
+   - **LiveContainer (Compatibility Testing Environment):** Import and launch inside the container. Please note that LiveContainer may experience anomalies due to limitations or compatibility issues within the container itself, even after adjusting settings. *(On iPadOS, please also set `UIDeviceFamily` to `1` in LiveContainer's own `Info.plist` to force portrait iPhone simulator mode and prevent UI layout anomalies.)*
 
 > **Disclaimer:** This `.ipa` is provided without pre-bundled signing certificates. Users are responsible for signing the binary with their own Apple ID for personal testing and use.
 
@@ -52,9 +52,9 @@ DiaryX 是一款專為 iOS / iPadOS 打造的自由畫布手帳與日記 App。�
 ### 安裝方式（側載 Sideloading）
 1. 前往 [Releases](../../releases) 頁面下載最新版本的 `.ipa` 檔案。
 2. 建議使用發布說明中提供的 `SHA-256` 校驗碼確認檔案完整性。
-3. 使用您習慣的側載工具安裝至裝置：
-   - **SideStore：** 匯入 `.ipa` 並使用您個人的 Apple ID 進行簽署安裝。
-   - **LiveContainer：** 匯入並於容器內啟動。*（註：若在 iPadOS 上使用，請將 **LiveContainer 本身** 的 `UIDeviceFamily` 設為 `1`，以強制開啟直向 iPhone 模擬視窗模式，避免 UI 顯示異常。）*
+3. 使用側載工具安裝至裝置（**建議使用 SideStore**）：
+   - **SideStore（推薦）：** 匯入 `.ipa` 並使用您個人的 Apple ID 進行簽署安裝，整體相容性與穩定度最佳。
+   - **LiveContainer（相容性測試環境）：** 匯入並於容器內啟動。請留意 LiveContainer 屬於容器環境，即使調整設定仍可能因容器本身限制或相容性問題導致本 App 出現異常。*（若在 iPadOS 上測試，請將 **LiveContainer 本身** 的 `UIDeviceFamily` 設為 `1`，以強制開啟直向 iPhone 模擬視窗模式，避免 UI 顯示異常。）*
 
 > **免責聲明：** 本儲存庫提供之 `.ipa` 不包含任何預先綁定的簽署憑證，使用者需自行透過個人 Apple ID 簽署並僅供個人測試與使用。
 
@@ -81,9 +81,9 @@ DiaryX 是一款专为 iOS / iPadOS 打造的自由画布手帐与日记 App。�
 ### 安装方式（侧载 Sideloading）
 1. 前往 [Releases](../../releases) 页面下载最新版本的 `.ipa` 文件。
 2. 建议使用发布说明中提供的 `SHA-256` 校验码确认文件完整性。
-3. 使用您习惯的侧载工具安装至设备：
-   - **SideStore：** 导入 `.ipa` 并使用您个人的 Apple ID 进行签署安装。
-   - **LiveContainer：** 导入并于容器内启动。*（注：若在 iPadOS 上使用，请将 **LiveContainer 本身** 的 `UIDeviceFamily` 设为 `1`，以强制开启竖屏 iPhone 模拟窗口模式，避免 UI 显示异常。）*
+3. 使用侧载工具安装至设备（**建议使用 SideStore**）：
+   - **SideStore（推荐）：** 导入 `.ipa` 并使用您个人的 Apple ID 进行签署安装，整体体验与稳定性最佳。
+   - **LiveContainer（兼容性测试环境）：** 导入并于容器内启动。请注意 LiveContainer 属于容器环境，即便进行相关设置调整，仍可能因容器本身的限制或兼容性问题导致本 App 出现异常。*（若在 iPadOS 上测试，请将 **LiveContainer 本身** 的 `UIDeviceFamily` 设为 `1`，以强制开启竖屏 iPhone 模拟窗口模式，避免 UI 显示异常。）*
 
 > **免责声明：** 本仓库提供之 `.ipa` 不包含任何预先绑定的签署证书，用户需自行通过个人 Apple ID 签署并仅供个人测试与使用。
 
@@ -110,9 +110,9 @@ DiaryX は、iOS / iPadOS 向けの自由キャンバス型手帳・日記アプ
 ### インストール方法（サイドロード）
 1. [Releases](../../releases) ページから最新版の `.ipa` ファイルをダウンロードします。
 2. リリースノートに記載された `SHA-256` チェックサムでファイルの整合性を確認してください。
-3. お好みのサイドロードツールを使用して端末にインストールします：
-   - **SideStore：** `.ipa` をインポートし、ご自身の Apple ID で署名してインストールします。
-   - **LiveContainer：** コンテナ内にインポートして起動します。*（注：iPadOS で使用する場合は、UI の表示崩れを防ぐため、**LiveContainer 本体** の `UIDeviceFamily` を `1` に設定し、縦向きの iPhone シミュレーターモードで強制起動させてください。）*
+3. サイドロードツールを使用して端末にインストールします（**SideStore の利用を推奨します**）：
+   - **SideStore（推奨）：** `.ipa` をインポートし、ご自身の Apple ID で署名してインストールします。最も安定した動作が期待できます。
+   - **LiveContainer（互換性テスト環境）：** コンテナ内にインポートして起動します。LiveContainer はコンテナ環境のため、設定を変更してもコンテナ自体の制限や互換性の問題により、本アプリの動作に異常が生じる場合があります。*（iPadOS でテストする場合は、UI の表示崩れを防ぐため、**LiveContainer 本体** の `UIDeviceFamily` を `1` に設定し、縦向きの iPhone シミュレーターモードで強制起動させてください。）*
 
 > **免責事項：** 本リポジトリで配布される `.ipa` には署名証明書は含まれていません。個人でのテストおよび使用を目的として、ユーザーご自身の Apple ID で署名を行ってください。
 
