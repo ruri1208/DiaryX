@@ -5,7 +5,7 @@
 **完全免费 · 隐私优先 · 你的手帐，你作主**  
 **完全無料 · プライバシー最優先 · あなたの手帳、あなたのルール**
 
-[English](#english) | [繁體中文](#繁體中文) | [简体中文](#简体中文) | [日本語](#日本語)
+[English](#english) | [繁體中文](#繁體中文) | [简体中文](#简体中文) | [日本語](#日本語) | [Testing Guide / 測試指南](./TESTING.md)
 
 ---
 
@@ -29,8 +29,11 @@ DiaryX is a free-form canvas journaling and scrapbooking app for iOS/iPadOS. Des
 
 > **Disclaimer:** This `.ipa` is provided without pre-bundled signing certificates. Users are responsible for signing the binary with their own Apple ID for personal testing and use.
 
+### Multi-Device Testing & Feedback
+Help make **DiaryX** more reliable before wider release! If you are testing on different iPhone/iPad models, real devices vs. simulators, or a dual-screen **iPhone Duo**, please check the **[Testing Guide (TESTING.md)](./TESTING.md)** and report your findings or screenshots on **[GitHub Issues](../../issues)**. Thank you for testing!
+
 ### Repository Scope
-- **Public:** Releases (`.ipa`), documentation, release notes, and screenshots.
+- **Public:** Releases (`.ipa`), documentation, testing guide, release notes, and screenshots.
 - **Private:** Swift source code, Xcode project, and original assets.
 
 ### License
@@ -58,8 +61,11 @@ DiaryX 是一款專為 iOS / iPadOS 打造的自由畫布手帳與日記 App。�
 
 > **免責聲明：** 本儲存庫提供之 `.ipa` 不包含任何預先綁定的簽署憑證，使用者需自行透過個人 Apple ID 簽署並僅供個人測試與使用。
 
+### 多裝置測試與回饋
+歡迎協助在正式廣泛上架前驗證不同裝置的穩定度！如果你正在使用不同型號的 iPhone / iPad、實機或模擬器，或是雙螢幕的 **iPhone Duo** 進行測試，請參閱 **[測試指南（TESTING.md）](./TESTING.md#繁體中文)**，並前往 **[GitHub Issues](../../issues)** 回報畫面狀況或截圖。非常感謝每一位幫忙測試的夥伴！
+
 ### 儲存庫公開範圍
-- **公開（Public）：** Releases（`.ipa` 安裝包）、說明文件、版本更新紀錄與預覽截圖。
+- **公開（Public）：** Releases（`.ipa` 安裝包）、說明文件、測試指南、版本更新紀錄與預覽截圖。
 - **不公開（Private）：** Swift 原始碼、Xcode 專案檔與原始設計素材。
 
 ### 授權條款
@@ -87,8 +93,11 @@ DiaryX 是一款专为 iOS / iPadOS 打造的自由画布手帐与日记 App。�
 
 > **免责声明：** 本仓库提供之 `.ipa` 不包含任何预先绑定的签署证书，用户需自行通过个人 Apple ID 签署并仅供个人测试与使用。
 
+### 多设备测试与反馈
+欢迎协助在正式广泛发布前验证不同设备的稳定性！如果你正在使用不同型号的 iPhone / iPad、真机或模拟器，或是双屏的 **iPhone Duo** 进行测试，请参阅 **[测试指南（TESTING.md）](./TESTING.md#简体中文)**，并前往 **[GitHub Issues](../../issues)** 反馈显示情况或截图。非常感谢每一位帮忙测试的朋友！
+
 ### 仓库公开范围
-- **公开（Public）：** Releases（`.ipa` 安装包）、说明文档、版本更新记录与预览截图。
+- **公开（Public）：** Releases（`.ipa` 安装包）、说明文档、测试指南、版本更新记录与预览截图。
 - **不公开（Private）：** Swift 源码、Xcode 工程文件与原始设计素材。
 
 ### 许可协议
@@ -116,8 +125,11 @@ DiaryX は、iOS / iPadOS 向けの自由キャンバス型手帳・日記アプ
 
 > **免責事項：** 本リポジトリで配布される `.ipa` には署名証明書は含まれていません。個人でのテストおよび使用を目的として、ユーザーご自身の Apple ID で署名を行ってください。
 
+### マルチデバイステスト＆フィードバック
+より多くの環境で安定して動作するよう、実機テストへのご協力をお待ちしております！各種 iPhone / iPad、実機またはシミュレーター、あるいはデュアルスクリーンの **iPhone Duo** でテストされている方は、**[テストガイド（TESTING.md）](./TESTING.md#日本語)** をご確認のうえ、**[GitHub Issues](../../issues)** まで動作状況やスクリーンショットをお寄せください。テストにご協力いただいた皆さまに心より感謝いたします！
+
 ### リポジトリの公開範囲
-- **公開（Public）：** Releases（`.ipa` ファイル）、ドキュメント、リリースノート、スクリーンショット。
+- **公開（Public）：** Releases（`.ipa` ファイル）、ドキュメント、テストガイド、リリースノート、スクリーンショット。
 - **非公開（Private）：** Swift ソースコード、Xcode プロジェクトファイル、オリジナルアセット。
 
 ### ライセンス
