@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiaryX — Free-Form Canvas Journal for iOS &amp; iPadOS</title>
+  <meta name="description" content="DiaryX is a completely free, privacy-first, free-form canvas journaling &amp; scrapbooking app for iOS and iPadOS. 100% offline local storage, zero bloat, and full UI customization." />
+  <style>
+    :root {
+      --bg: #fdf8fa;
+      --card: #ffffff;
+      --text: #24292f;
+      --muted: #57606a;
+      --accent: #d96b96;
+      --accent-hover: #c25580;
+      --border: #eaeef2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 28px 20px 60px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 36px;
+    }
+    .brand { font-weight: 700; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+    .lang-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 14px; font-size: 0.875rem; cursor: pointer; color: var(--text);
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--accent); color: #fff; border-color: var(--accent);
+    }
+    .hero {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      padding: 36px 28px; text-align: center; margin-bottom: 24px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.03);
+    }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .tagline { font-size: 1.05rem; color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+    .desc { color: var(--muted); max-width: 620px; margin: 0 auto 24px; }
+    .btn-group { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 22px; border-radius: 12px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: #f6f8fa; color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: #eef1f4; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 26px 24px; margin-bottom: 20px;
+    }
+    .card h2 { font-size: 1.25rem; margin-bottom: 12px; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    li strong { color: var(--text); }
+    .note {
+      background: #fff8f2; border-left: 4px solid #e69553;
+      padding: 12px 16px; border-radius: 8px; font-size: 0.92rem; color: #5c3b1e; margin-top: 12px;
+    }
+    footer {
+      text-align: center; margin-top: 36px; font-size: 0.875rem; color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="./">DiaryX</a>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('zh-Hant', this)">繁體中文</button>
+        <button class="lang-btn" onclick="setLang('zh-Hans', this)">简体中文</button>
+        <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+      </div>
+    </nav>
+
+    <!-- English -->
+    <main data-lang="en" class="active">
+      <section class="hero">
+        <h1>DiaryX</h1>
+        <div class="tagline">Completely Free · Privacy-First · Your Journal, Your Rules</div>
+        <p class="desc">A free-form canvas journaling and scrapbooking app for iOS &amp; iPadOS. Designed with zero bloat, no ads, no accounts, and 100% local sandbox storage.</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="https://github.com/ruri1208/DiaryX/releases/latest">Download Latest (.ipa)</a>
+          <a class="btn btn-secondary" href="https://github.com/ruri1208/DiaryX">GitHub Repository</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Key Features</h2>
+        <ul>
+          <li><strong>Free-Form Canvas:</strong> Freely move, scale, and rotate text, SF Symbols, and imported photos, then export clean PNG pages.</li>
+          <li><strong>Full UI Customization:</strong> Import custom app backgrounds and bottom toolbar icons, and customize text colors infinitely via the native iOS Color Picker.</li>
+          <li><strong>Portrait-Locked Layout:</strong> Strictly locked to portrait orientation to prevent canvas elements from shifting.</li>
+          <li><strong>100% Offline &amp; Private:</strong> No servers, no cloud sync conflicts, no tracking. Accessible directly via the iOS Files app.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Installation &amp; Support</h2>
+        <ul>
+          <li><strong>SideStore (Recommended):</strong> Download the <code>.ipa</code> from GitHub Releases and sign with your personal Apple ID for the best stability.</li>
+          <li><strong>LiveContainer Note:</strong> Compatibility testing environment only; container limits may cause unexpected behavior.</li>
+          <li><strong>Multi-Device &amp; iPhone Duo Testing:</strong> Check our <a href="https://github.com/ruri1208/DiaryX/blob/main/TESTING.md">Testing Guide</a> or report feedback on <a href="https://github.com/ruri1208/DiaryX/issues">GitHub Issues</a>.</li>
+        </ul>
+        <div class="note">App Store release is planned after community multi-device validation. Future optional developer support will never lock any features.</div>
+      </section>
+    </main>
+
+    <!-- 繁體中文 -->
+    <main data-lang="zh-Hant">
+      <section class="hero">
+        <h1>DiaryX</h1>
+        <div class="tagline">完全免費 · 隱私優先 · 你的手帳，你作主</div>
+        <p class="desc">專為 iOS / iPadOS 打造的自由畫布手帳與日記 App。零多餘功能、無廣告、免帳號，100% 本機沙盒儲存，回憶完全由你掌控。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="https://github.com/ruri1208/DiaryX/releases/latest">下載最新版本 (.ipa)</a>
+          <a class="btn btn-secondary" href="https://github.com/ruri1208/DiaryX">GitHub 專案首頁</a>
+          <a class="btn btn-secondary" href="./privacy.html">隱私權政策</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>核心特色</h2>
+        <ul>
+          <li><strong>自由畫布排版：</strong> 自由拖曳、縮放與旋轉文字、SF Symbols 與匯入圖片，一鍵匯出純淨 PNG 圖片。</li>
+          <li><strong>全介面高度自訂：</strong> 支援匯入自訂背景與底部工具列圖示，並透過 iOS 原生調色盤無限自訂文字顏色。</li>
+          <li><strong>直向版面鎖定：</strong> 嚴格鎖定為直向顯示，徹底避免自由畫布元素因旋轉而跑版。</li>
+          <li><strong>100% 離線與隱私優先：</strong> 無伺服器、無雲端衝突、無任何追蹤，可透過 iOS「檔案」App 隨時管理資料。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>安裝與技術支援</h2>
+        <ul>
+          <li><strong>推薦使用 SideStore：</strong> 從 GitHub Releases 下載 <code>.ipa</code> 並以個人 Apple ID 簽署安裝，穩定度最佳。</li>
+          <li><strong>LiveContainer 說明：</strong> 屬相容性測試環境，可能因容器本身限制導致異常。</li>
+          <li><strong>多裝置與 iPhone Duo 測試：</strong> 歡迎參閱 <a href="https://github.com/ruri1208/DiaryX/blob/main/TESTING.md#繁體中文">測試指南</a> 並至 <a href="https://github.com/ruri1208/DiaryX/issues">GitHub Issues</a> 回報問題。</li>
+        </ul>
+        <div class="note">完成多裝置穩定性驗證後將推進 App Store 免費上架；未來若加入自願性支持開發者內購，絕不鎖定任何功能。</div>
+      </section>
+    </main>
+
+    <!-- 简体中文 -->
+    <main data-lang="zh-Hans">
+      <section class="hero">
+        <h1>DiaryX</h1>
+        <div class="tagline">完全免费 · 隐私优先 · 你的手帐，你作主</div>
+        <p class="desc">专为 iOS / iPadOS 打造的自由画布手帐与日记 App。零多余功能、无广告、免账号，100% 本地沙盒存储，回忆完全由你掌控。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="https://github.com/ruri1208/DiaryX/releases/latest">下载最新版本 (.ipa)</a>
+          <a class="btn btn-secondary" href="https://github.com/ruri1208/DiaryX">GitHub 项目主页</a>
+          <a class="btn btn-secondary" href="./privacy.html">隐私政策</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>核心特色</h2>
+        <ul>
+          <li><strong>自由画布排版：</strong> 自由拖拽、缩放与旋转文字、SF Symbols 与导入图片，一键导出纯净 PNG 图片。</li>
+          <li><strong>全界面高度自定义：</strong> 支持导入自定义背景与底部工具栏图标，并通过 iOS 原生取色器无限自定义文字颜色。</li>
+          <li><strong>竖屏版面锁定：</strong> 严格锁定为竖屏显示，彻底避免自由画布元素因旋转而跑版。</li>
+          <li><strong>100% 离线与隐私优先：</strong> 无服务器、无云端冲突、无任何追踪，可通过 iOS“文件” App 随时管理数据。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>安装与技术支持</h2>
+        <ul>
+          <li><strong>建议使用 SideStore：</strong> 从 GitHub Releases 下载 <code>.ipa</code> 并使用个人 Apple ID 签署安装，稳定性最佳。</li>
+          <li><strong>LiveContainer 说明：</strong> 属兼容性测试环境，可能因容器本身限制导致异常。</li>
+          <li><strong>多设备与 iPhone Duo 测试：</strong> 欢迎参阅 <a href="https://github.com/ruri1208/DiaryX/blob/main/TESTING.md#简体中文">测试指南</a> 并前往 <a href="https://github.com/ruri1208/DiaryX/issues">GitHub Issues</a> 反馈问题。</li>
+        </ul>
+        <div class="note">完成多设备稳定性验证后将推进 App Store 免费上架；未来若加入自愿性支持开发者内购，绝不锁定任何功能。</div>
+      </section>
+    </main>
+
+    <!-- 日本語 -->
+    <main data-lang="ja">
+      <section class="hero">
+        <h1>DiaryX</h1>
+        <div class="tagline">完全無料 · プライバシー最優先 · あなたの手帳、あなたのルール</div>
+        <p class="desc">iOS / iPadOS 向けの自由キャンバス型手帳・日記アプリ。余計な機能や広告、アカウント登録を一切排除し、100% ローカルサンドボックスでデータを安全に保存します。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="https://github.com/ruri1208/DiaryX/releases/latest">最新版をダウンロード (.ipa)</a>
+          <a class="btn btn-secondary" href="https://github.com/ruri1208/DiaryX">GitHub リポジトリ</a>
+          <a class="btn btn-secondary" href="./privacy.html">プライバシーポリシー</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>主な特徴</h2>
+        <ul>
+          <li><strong>自由なキャンバスレイアウト：</strong> テキスト、SF Symbols、画像を自由に移動・拡大縮小・回転し、PNG 画像として書き出せます。</li>
+          <li><strong>UI のフルカスタマイズ：</strong> 背景画像や下部ツールバーアイコンのインポート、カラーピッカーでの文字色変更に対応。</li>
+          <li><strong>縦画面（ポートレート）固定：</strong> 画面回転によるレイアウト崩れを防ぐため、縦画面表示に固定されています。</li>
+          <li><strong>100% オフライン＆プライバシー最優先：</strong> サーバー通信やトラッキングは一切なし。iOS の「ファイル」アプリからいつでもデータ管理が可能です。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>インストール＆サポート</h2>
+        <ul>
+          <li><strong>SideStore 推奨：</strong> GitHub Releases から <code>.ipa</code> をダウンロードし、ご自身の Apple ID で署名してインストールしてください。</li>
+          <li><strong>LiveContainer について：</strong> 互換性テスト環境であり、コンテナ自体の制限により異常が生じる場合があります。</li>
+          <li><strong>実機・iPhone Duo テスト：</strong> <a href="https://github.com/ruri1208/DiaryX/blob/main/TESTING.md#日本語">テストガイド</a> をご確認のうえ、<a href="https://github.com/ruri1208/DiaryX/issues">GitHub Issues</a> までフィードバックをお寄せください。</li>
+        </ul>
+        <div class="note">実機テスト完了後、App Store での無料公開を予定しています。将来的な開発者支援オプションも機能制限なしで利用可能です。</div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 ruri1208 · DiaryX. All rights reserved.</p>
+      <p style="margin-top: 6px;">
+        <a href="./privacy.html">Privacy Policy / 隱私權政策</a> ·
+        <a href="https://github.com/ruri1208/DiaryX/issues">Support / 技術支援</a> ·
+        <a href="https://github.com/ruri1208/DiaryX/blob/main/LICENSE.md">License</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
+      document.querySelector('[data-lang="' + lang + '"]').classList.add('active');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
