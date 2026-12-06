@@ -9,6 +9,17 @@
 
 ---
 
+## App Demo · 介面與自訂效果演示 · 界面与自定义效果演示 · アプリデモ
+
+> Watch **DiaryX** in action — showcasing custom AI-generated pastel backgrounds, custom bottom toolbar icons, and smooth tab transitions across **Journal**, **Library**, **Memory**, **Settings**, and **About**.  
+> 實際操作演示 —— 展示自訂 AI 粉彩背景、自訂底部工具列圖示，以及 **Journal**、**Library**、**Memory**、**Settings** 與 **About** 五大分頁的流暢切換效果。  
+> 实际操作演示 —— 展示自定义 AI 粉彩背景、自定义底部工具栏图标，以及 **Journal**、**Library**、**Memory**、**Settings** 与 **About** 五大标签页的流畅切换效果。  
+> 実際の動作デモ —— カスタム AI パステル背景、カスタム下部ツールバーアイコン、および **Journal**・**Library**・**Memory**・**Settings**・**About** の5つのタブのスムーズな切り替えをご覧ください。
+
+https://github.com/user-attachments/assets/ad401c51-a4a0-44d8-8f19-c0b7c655b891
+
+---
+
 ## English
 
 DiaryX is a free-form canvas journaling and scrapbooking app for iOS/iPadOS. Designed with zero bloat, no ads, no accounts, and 100% local sandbox storage, your memories stay completely on your device under your full control.
@@ -33,7 +44,7 @@ DiaryX is a free-form canvas journaling and scrapbooking app for iOS/iPadOS. Des
 Help make **DiaryX** more reliable before wider release! If you are testing on different iPhone/iPad models, real devices vs. simulators, or a dual-screen **iPhone Duo**, please check the **[Testing Guide (TESTING.md)](./TESTING.md)** and report your findings or screenshots on **[GitHub Issues](../../issues)**. Thank you for testing!
 
 ### Repository Scope
-- **Public:** Releases (`.ipa`), documentation, testing guide, release notes, and screenshots.
+- **Public:** Releases (`.ipa`), documentation, testing guide, release notes, and preview media.
 - **Private:** Swift source code, Xcode project, and original assets.
 
 ### License
@@ -65,7 +76,7 @@ DiaryX 是一款專為 iOS / iPadOS 打造的自由畫布手帳與日記 App。�
 歡迎協助在正式廣泛上架前驗證不同裝置的穩定度！如果你正在使用不同型號的 iPhone / iPad、實機或模擬器，或是雙螢幕的 **iPhone Duo** 進行測試，請參閱 **[測試指南（TESTING.md）](./TESTING.md#繁體中文)**，並前往 **[GitHub Issues](../../issues)** 回報畫面狀況或截圖。非常感謝每一位幫忙測試的夥伴！
 
 ### 儲存庫公開範圍
-- **公開（Public）：** Releases（`.ipa` 安裝包）、說明文件、測試指南、版本更新紀錄與預覽截圖。
+- **公開（Public）：** Releases（`.ipa` 安裝包）、說明文件、測試指南、版本更新紀錄與預覽影片／截圖。
 - **不公開（Private）：** Swift 原始碼、Xcode 專案檔與原始設計素材。
 
 ### 授權條款
@@ -97,7 +108,7 @@ DiaryX 是一款专为 iOS / iPadOS 打造的自由画布手帐与日记 App。�
 欢迎协助在正式广泛发布前验证不同设备的稳定性！如果你正在使用不同型号的 iPhone / iPad、真机或模拟器，或是双屏的 **iPhone Duo** 进行测试，请参阅 **[测试指南（TESTING.md）](./TESTING.md#简体中文)**，并前往 **[GitHub Issues](../../issues)** 反馈显示情况或截图。非常感谢每一位帮忙测试的朋友！
 
 ### 仓库公开范围
-- **公开（Public）：** Releases（`.ipa` 安装包）、说明文档、测试指南、版本更新记录与预览截图。
+- **公开（Public）：** Releases（`.ipa` 安装包）、说明文档、测试指南、版本更新记录与预览视频／截图。
 - **不公开（Private）：** Swift 源码、Xcode 工程文件与原始设计素材。
 
 ### 许可协议
@@ -129,7 +140,7 @@ DiaryX は、iOS / iPadOS 向けの自由キャンバス型手帳・日記アプ
 より多くの環境で安定して動作するよう、実機テストへのご協力をお待ちしております！各種 iPhone / iPad、実機またはシミュレーター、あるいはデュアルスクリーンの **iPhone Duo** でテストされている方は、**[テストガイド（TESTING.md）](./TESTING.md#日本語)** をご確認のうえ、**[GitHub Issues](../../issues)** まで動作状況やスクリーンショットをお寄せください。テストにご協力いただいた皆さまに心より感謝いたします！
 
 ### リポジトリの公開範囲
-- **公開（Public）：** Releases（`.ipa` ファイル）、ドキュメント、テストガイド、リリースノート、スクリーンショット。
+- **公開（Public）：** Releases（`.ipa` ファイル）、ドキュメント、テストガイド、リリースノート、プレビュー動画・スクリーンショット。
 - **非公開（Private）：** Swift ソースコード、Xcode プロジェクトファイル、オリジナルアセット。
 
 ### ライセンス
